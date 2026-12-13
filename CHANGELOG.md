@@ -2,6 +2,16 @@
 
 All notable changes to the Parachute mod. Versions match the Git tags and the version in `Mod\Parachute\ModInfo.xml`, except that a pre-release tag such as `v1.0.0-beta` carries the plain version (`1.0.0`) in `ModInfo.xml`, which is what the game shows.
 
+## 1.0.1 - 2026-12-13
+
+First release without the beta label.
+
+### Fixed
+- 7 Days to Die v3.5 (b16): opening the canopy no longer fails. v3.5 added a parameter to the game's add-buff call, which broke 1.0.0-beta on v3.5. The mod now finds the call at run time, so one DLL runs on v3.4 (b6 and b10) and v3.5. Tested in game on v3.5 (b16) and v3.4 (b10).
+
+### Changed
+- Built against 7 Days to Die v3.5 (b16). Nothing else the mod uses changed from v3.4 (b10), and the asset bundle is unchanged (same Unity version).
+
 ## 1.0.0-beta - 2026-10-26
 
 `ModInfo.xml` says 1.0.0. Multiplayer was tested on a v3.4 dedicated server with two players on separate PCs: each saw the other's canopy open, steer and collapse, the hanging pose, the pack and the sounds, with no errors in the logs. Not yet tested: a peer-hosted game, late joining, and removing the mod while another player watches.

@@ -1,4 +1,4 @@
-# Parachute for 7 Days to Die v3.4 (b6)
+# Parachute for 7 Days to Die v3.5 (b16)
 
 A mod that adds a parachute as a chest-armor mod, for single player and multiplayer (peer-hosted games and dedicated servers). Install it in the chest armor you are wearing, and while falling you can press Jump to open a steerable ram-air canopy. You take no fall damage while the canopy is open. The parachute is not used up: it repacks itself and can be deployed again as often as you like.
 
@@ -114,4 +114,4 @@ The two mods work side by side and neither needs the other. The Jump press that 
 
 ## Status
 
-Version 1.0.0-beta (the game shows 1.0.0). Built against v3.4 (b6). Deploying, steering, the canopy, the pack and the sounds have been tried in single player, and multiplayer has been tried on a dedicated server with two players. Not yet tried: a peer-hosted game, late joining and some of the other cases in the multiplayer test plan. The deploy sound will be revisited. The trader stock and the schematic's world-loot drop have not been seen in game yet, because they need a long playthrough. See `CHANGELOG.md` for what changed in each version.
+Version 1.0.1. Built against v3.5 (b16); the same DLL also runs on v3.4 (b6 and b10), and both were tested in game. 1.0.0-beta runs on v3.4 only. Deploying, steering, the canopy, the pack and the sounds have been tried in single player, and multiplayer has been tried on a dedicated server with two players. Not yet tried: a peer-hosted game, late joining and some of the other cases in the multiplayer test plan. The deploy sound will be revisited. The trader stock and the schematic's world-loot drop have not been seen in game yet, because they need a long playthrough. See `CHANGELOG.md` for what changed in each version.
